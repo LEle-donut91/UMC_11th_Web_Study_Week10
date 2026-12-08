@@ -11,7 +11,7 @@ interface MovieGridProps {
 export default function MovieGrid({ movies }: MovieGridProps) {
   return (
     <section className="w-full">
-      <h1 className="text-[28px] font-bold text-[#111111] mb-6">영화 목록</h1>
+      <h1 className="text-[28px] font-bold text-[#111111] mb-6">지금 인기 있는 영화</h1>
       <div className="grid grid-cols-5 gap-5">
         {movies.map((movie) => (
           <MovieCard key={movie.id} movie={movie} />
